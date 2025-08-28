@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+
+        <h1>Cascata, Especificidade, Combinadores, Box, Model e Display</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#cascata">Cascata</a></li>
+                <li><a href="#especificidade">Epecificidade</a></li>
+                <li><a href="#pseudo classes">Pseudo classes</a></li>
+                <li><a href="#display inline e block">Display inline e block</a></li>
+                <li><a href="#margin, padding e border">Margin, padding e border</a></li>
+                <li><a href="#shorthand">Shorthand</a></li>
+                <li><a href="#box sizing : border box">Box sizing : border box</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="cascata" id="cascata">
+    
+    <h2>Cascata</h2>
+
+    <p>A cascata é o processo que o navegador usa pra decidir qual estilo aplicar a um elemento quando há mútiplas regras competindo entre si.</p>
+ 
+</div>
+
+ 
+<div class="especificidade" id="especificiade">
+    <h2>Especificidade</h2>
+
+    <p>Especificidade é uma forma de determinar qual seletor tem mais "peso" na hora de aplicar o estilo, exemplo: "id (100)", "classe(10)", "tag(1)"</p>
+   
+    </div>
+
+    <div class="combinações" id="combinações">
+        <h2>Combinações</h2>
+        <ul>
+            <li>primeiro h1 : significa selecionar todos h1 que estão com a classe primeiro</li>
+            <li>primeiro > h1 : significa selecionar apenas os filhos diretos de h1</li>
+            <li>primeiro h1 + h1 : sigifica selecionar o h1 que vem imediatamente deppois do outro h1 dentro de primeiro</li>
+        </ul>
+    </div>
+    <div class="pseudo classes" id="pseudo classes">
+        <h2>Pseudo classes</h2>
+        <ul>
+            <li>first-child : seleciona o primeiro filho</li>
+            <li>last-child : seleciona o ultimo filho</li>
+            <li>nth-of-child : seleciona o filho selecionado</li>
+            <li>nth-of-type : seleciona o filho de um determinado tipo de elemento</li>
+        </ul>
+    </div>
+    
+    <div class="display inline e block" id="display inline e block">
+        <h2>diferença entre display : inline, e display : bolock</h2>
+        <p> display inline : não quebra linha, ignora width e height, tamanho do conteúdo.</p>
+        <p> display block :  quebra linha, aceita width e height, ocupará toda largura disponível.</p>
+
+        <h2 id="elementos">Elementos</h2>
+
+        <div >
+            <h3>Display inline</h3>
+            <ul>
+                <li>span</li>
+                <li>a</li>
+                <li>strong</li>
+                <li>img</li>
+            </ul>
+            <h3>Display block</h3>
+            <ul>
+                <li>div</li>
+                <li>p</li>
+                <li>h1 até h6</li>
+                <li>section, header, footer</li>
+                <li>ul, ol, li</li>
+            </ul>
+            
+        </div>
+
+
+    </div>
+<div class="margin, padding e border" id="margin, padding e border">
+    <h2>Margin, padding e border</h2>
+    <p>essas propiedades definem o espaçamento e borda ao redor dos elementos</p>
+
+    <p>Margin : espaço fora do elemento (entre elementos).</p>
+    <p>padding : espaço dentro do elemento (entre conteúdo e borda).</p>
+    <p>border : a borda em si do elemento.</p>
+</div>
+ <div class="shorthand" id="shorthand">
+     <h2>Shorthand</h2>
+     <p>1 valor : todos os lados</p>
+     <p>2 valores : topo e base e direita e esquerda</p>
+     <p>3 valores : topo, esquerda e direita, e base</p>
+     <p>4 valores : topo, direita, base e esquerda</p>
+ </div>
+ <div class="box sizing : border box" id="box sizing : border box">
+     <h2>Box-sizing : border box</h2>
+     <p>padrão "content box"
+        a largura (width) e altura (height) consideram só o conteúdo, e o padding + border são adcionados por fora. </p>
+
+        <p>border box : faz com que o padding e border sejam incluídos no width e height, evitando cálculos manuais.</p>
+    </div>
